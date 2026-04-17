@@ -2,6 +2,7 @@ package com.pluralsight;
 
 public class RollTheDiceApp {
     public static void main(String[] args) {
+
         Dice dice1 = new Dice();
         Dice dice2 = new Dice();
 
